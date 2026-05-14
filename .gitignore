@@ -1,0 +1,12 @@
+# Ignore local editor and operating system files
+.DS_Store
+.vscode/
+.idea/
+*.tmp
+
+# Keep credentials and local data out of practice commits
+.env
+*.sqlite
+*.db
+*.csv
+*.xlsx
